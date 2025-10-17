@@ -1,7 +1,38 @@
-# LowEnt
+# sv
 
-## Be anon, or not, chat freely
+Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
 
-### DEMO! WIP
+## Creating a project
 
-A nostr chat client that uses “low entropy keys” to create rooms or topics. Rooms are identified by the sha256 hash of a string, which serves as a private key for all participants to send messages. Supports anonymous and auth chat, pseudo-anon in progress. Cipher rooms,  encrypted messages using the room's public key. More features to come.
+If you're seeing this, you've probably already done this step. Congrats!
+
+```sh
+# create a new project in the current directory
+npx sv create
+
+# create a new project in my-app
+npx sv create my-app
+```
+
+## Developing
+
+Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+
+```sh
+npm run dev
+
+# or start the server and open the app in a new browser tab
+npm run dev -- --open
+```
+
+## Building
+
+To create a production version of your app:
+
+```sh
+npm run build
+```
+
+You can preview the production build with `npm run preview`.
+
+> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
