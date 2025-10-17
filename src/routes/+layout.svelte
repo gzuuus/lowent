@@ -1,12 +1,16 @@
 <script lang="ts">
+	import { ModeWatcher } from 'mode-watcher';
 	import '../app.css';
-	import favicon from '$lib/assets/favicon.svg';
+	import { Toaster } from '$lib/components/ui/sonner/index.js';
+	import Header from '$lib/components/Header.svelte';
 
 	let { children } = $props();
 </script>
 
-<svelte:head>
-	<link rel="icon" href={favicon} />
-</svelte:head>
+<ModeWatcher />
+<Header />
+<Toaster richColors />
 
-{@render children?.()}
+<div class="relative z-10 container mx-auto px-4 pt-20 pb-8">
+	{@render children()}
+</div>
