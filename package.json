@@ -49,6 +49,7 @@
 		"applesauce-loaders": "^4.0.0",
 		"applesauce-relay": "^4.1.0",
 		"lean-qr": "^2.6.0",
+		"lucide-svelte": "^0.546.0",
 		"mode-watcher": "^1.1.0"
 	}
 }
